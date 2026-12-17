@@ -1109,6 +1109,48 @@
       }
     ]
   },
+  "82": {
+    "nickNameId": 82,
+    "nickNameType": 2,
+    "rarity": 1,
+    "category": 2,
+    "nickNameTextKey": "NICK_NAME_82",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_82",
+    "conditions": [
+      {
+        "class": "MissionClear",
+        "missionId": 23181
+      }
+    ]
+  },
+  "83": {
+    "nickNameId": 83,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 2,
+    "nickNameTextKey": "NICK_NAME_83",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_83",
+    "conditions": [
+      {
+        "class": "MissionClear",
+        "missionId": 23182
+      }
+    ]
+  },
+  "84": {
+    "nickNameId": 84,
+    "nickNameType": 1,
+    "rarity": 3,
+    "category": 2,
+    "nickNameTextKey": "NICK_NAME_84",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_84",
+    "conditions": [
+      {
+        "class": "MissionClear",
+        "missionId": 23183
+      }
+    ]
+  },
   "110011": {
     "nickNameId": 110011,
     "nickNameType": 1,
@@ -2887,6 +2929,20 @@
       }
     ]
   },
+  "111252": {
+    "nickNameId": 111252,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_111252",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_111252",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 112522
+      }
+    ]
+  },
   "111261": {
     "nickNameId": 111261,
     "nickNameType": 1,
@@ -3503,6 +3559,76 @@
       }
     ]
   },
+  "112121": {
+    "nickNameId": 112121,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_112121",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_112121",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 121216
+      }
+    ]
+  },
+  "112131": {
+    "nickNameId": 112131,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_112131",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_112131",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 121316
+      }
+    ]
+  },
+  "112141": {
+    "nickNameId": 112141,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_112141",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_112141",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 121416
+      }
+    ]
+  },
+  "112151": {
+    "nickNameId": 112151,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_112151",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_112151",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 121516
+      }
+    ]
+  },
+  "112161": {
+    "nickNameId": 112161,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_112161",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_112161",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 121616
+      }
+    ]
+  },
   "112171": {
     "nickNameId": 112171,
     "nickNameType": 1,
@@ -3976,6 +4102,34 @@
       {
         "class": "HeroMaxRank",
         "heroCardId": 133513
+      }
+    ]
+  },
+  "113471": {
+    "nickNameId": 113471,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_113471",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_113471",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 134712
+      }
+    ]
+  },
+  "113481": {
+    "nickNameId": 113481,
+    "nickNameType": 1,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_113481",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_113481",
+    "conditions": [
+      {
+        "class": "HeroMaxRank",
+        "heroCardId": 134813
       }
     ]
   },
@@ -5645,6 +5799,76 @@
       }
     ]
   },
+  "212121": {
+    "nickNameId": 212121,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_212121",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_212121",
+    "conditions": [
+      {
+        "class": "SidekickMaxLevel",
+        "sidekickCardId": 121216
+      }
+    ]
+  },
+  "212131": {
+    "nickNameId": 212131,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_212131",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_212131",
+    "conditions": [
+      {
+        "class": "SidekickMaxLevel",
+        "sidekickCardId": 121316
+      }
+    ]
+  },
+  "212141": {
+    "nickNameId": 212141,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_212141",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_212141",
+    "conditions": [
+      {
+        "class": "SidekickMaxLevel",
+        "sidekickCardId": 121416
+      }
+    ]
+  },
+  "212151": {
+    "nickNameId": 212151,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_212151",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_212151",
+    "conditions": [
+      {
+        "class": "SidekickMaxLevel",
+        "sidekickCardId": 121516
+      }
+    ]
+  },
+  "212161": {
+    "nickNameId": 212161,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_212161",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_212161",
+    "conditions": [
+      {
+        "class": "SidekickMaxLevel",
+        "sidekickCardId": 121616
+      }
+    ]
+  },
   "212171": {
     "nickNameId": 212171,
     "nickNameType": 2,
@@ -6104,6 +6328,34 @@
       {
         "class": "SidekickMaxLevel",
         "sidekickCardId": 133516
+      }
+    ]
+  },
+  "213471": {
+    "nickNameId": 213471,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_213471",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_213471",
+    "conditions": [
+      {
+        "class": "SidekickMaxLevel",
+        "sidekickCardId": 134716
+      }
+    ]
+  },
+  "213481": {
+    "nickNameId": 213481,
+    "nickNameType": 2,
+    "rarity": 2,
+    "category": 3,
+    "nickNameTextKey": "NICK_NAME_213481",
+    "getConditionDescription": "NICK_NAME_DESCRIPTION_213481",
+    "conditions": [
+      {
+        "class": "SidekickMaxLevel",
+        "sidekickCardId": 134816
       }
     ]
   }

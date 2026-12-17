@@ -2023,5 +2023,1414 @@
         ]
       }
     ]
+  },
+  "188": {
+    "eventId": 188,
+    "characters": [
+      {
+        "eventId": 188,
+        "characterId": 71,
+        "stockId": 10711,
+        "chapterId": 1325,
+        "characterNameTextKey": "CARD_NAME_MELIDE",
+        "dicingImageAddress": "fg_melide_s01",
+        "iconAddress": "icon_melide_s01",
+        "favIncreaseItems": [
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 1,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 2,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 3,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 4,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 5,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 6,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 7,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "nextFavorability": 8,
+            "itemId": 288,
+            "value": 1
+          }
+        ],
+        "favRewards": [
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 1,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1325001,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 2,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_MELIDE_1",
+                "skillEntries": [
+                  {
+                    "skillId": 244,
+                    "replaceSkillId": 0
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 3,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1325002,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 4,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_MELIDE_2",
+                "skillEntries": [
+                  {
+                    "skillId": 245,
+                    "replaceSkillId": 244
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 5,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1325003,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 6,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_MELIDE_3",
+                "skillEntries": [
+                  {
+                    "skillId": 246,
+                    "replaceSkillId": 245
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 7,
+            "executors": [
+              {
+                "class": "ItemGet",
+                "value": 1,
+                "itemId": 278,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_CARD_PACK"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 71,
+            "favorability": 8,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1325004,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "eventId": 188,
+        "characterId": 72,
+        "stockId": 10721,
+        "chapterId": 1329,
+        "characterNameTextKey": "CARD_NAME_YOSHIORI",
+        "dicingImageAddress": "fg_yoshiori_s01",
+        "iconAddress": "icon_yoshiori_s01",
+        "favIncreaseItems": [
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 1,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 2,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 3,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 4,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 5,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 6,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 7,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "nextFavorability": 8,
+            "itemId": 288,
+            "value": 1
+          }
+        ],
+        "favRewards": [
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 1,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1329001,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 2,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_YOSHIORI_1",
+                "skillEntries": [
+                  {
+                    "skillId": 247,
+                    "replaceSkillId": 0
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 3,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1329002,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 4,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_YOSHIORI_2",
+                "skillEntries": [
+                  {
+                    "skillId": 248,
+                    "replaceSkillId": 247
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 5,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1329003,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 6,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_YOSHIORI_3",
+                "skillEntries": [
+                  {
+                    "skillId": 249,
+                    "replaceSkillId": 248
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 7,
+            "executors": [
+              {
+                "class": "ItemGet",
+                "value": 1,
+                "itemId": 278,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_CARD_PACK"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 72,
+            "favorability": 8,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1329004,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "eventId": 188,
+        "characterId": 125,
+        "stockId": 11251,
+        "chapterId": 1328,
+        "characterNameTextKey": "CARD_NAME_VISCUNAM",
+        "dicingImageAddress": "fg_viscunam_s01",
+        "iconAddress": "icon_viscunam_s01",
+        "favIncreaseItems": [
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 1,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 2,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 3,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 4,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 5,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 6,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 7,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "nextFavorability": 8,
+            "itemId": 288,
+            "value": 1
+          }
+        ],
+        "favRewards": [
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 1,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1328001,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 2,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_VISCUNAM_1",
+                "skillEntries": [
+                  {
+                    "skillId": 235,
+                    "replaceSkillId": 0
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 3,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1328002,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 4,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_VISCUNAM_2",
+                "skillEntries": [
+                  {
+                    "skillId": 236,
+                    "replaceSkillId": 235
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 5,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1328003,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 6,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_VISCUNAM_3",
+                "skillEntries": [
+                  {
+                    "skillId": 237,
+                    "replaceSkillId": 236
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 7,
+            "executors": [
+              {
+                "class": "ItemGet",
+                "value": 1,
+                "itemId": 278,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_CARD_PACK"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 125,
+            "favorability": 8,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1328004,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "eventId": 188,
+        "characterId": 161,
+        "stockId": 11611,
+        "chapterId": 1321,
+        "characterNameTextKey": "CARD_NAME_THEOREOL",
+        "dicingImageAddress": "fg_theoreol_s01",
+        "iconAddress": "icon_theoreol_s01",
+        "favIncreaseItems": [
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 1,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 2,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 3,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 4,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 5,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 6,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 7,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "nextFavorability": 8,
+            "itemId": 288,
+            "value": 1
+          }
+        ],
+        "favRewards": [
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 1,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1321001,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 2,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_RUCHBATH_1",
+                "skillEntries": [
+                  {
+                    "skillId": 207,
+                    "replaceSkillId": 0
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 3,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1321002,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 4,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_RUCHBATH_1",
+                "skillEntries": [
+                  {
+                    "skillId": 207,
+                    "replaceSkillId": 207
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 5,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1321003,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 6,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_RUCHBATH_2",
+                "skillEntries": [
+                  {
+                    "skillId": 208,
+                    "replaceSkillId": 207
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 7,
+            "executors": [
+              {
+                "class": "ItemGet",
+                "value": 1,
+                "itemId": 278,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_COLLECT_CARD"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 161,
+            "favorability": 8,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1321004,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "eventId": 188,
+        "characterId": 289,
+        "stockId": 12891,
+        "chapterId": 1322,
+        "characterNameTextKey": "CARD_NAME_FARDEN",
+        "dicingImageAddress": "fg_farden_s01",
+        "iconAddress": "icon_farden_s01",
+        "favIncreaseItems": [
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 1,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 2,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 3,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 4,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 5,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 6,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 7,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "nextFavorability": 8,
+            "itemId": 288,
+            "value": 1
+          }
+        ],
+        "favRewards": [
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 1,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1322001,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 2,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_FARDEN_1",
+                "skillEntries": [
+                  {
+                    "skillId": 215,
+                    "replaceSkillId": 0
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 3,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1322002,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 4,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_FARDEN_1",
+                "skillEntries": [
+                  {
+                    "skillId": 215,
+                    "replaceSkillId": 215
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 5,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1322003,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 6,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_FARDEN_2",
+                "skillEntries": [
+                  {
+                    "skillId": 216,
+                    "replaceSkillId": 215
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 7,
+            "executors": [
+              {
+                "class": "ItemGet",
+                "value": 1,
+                "itemId": 278,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_COLLECT_CARD"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 289,
+            "favorability": 8,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1322004,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_VACATION_QUEST"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "eventId": 188,
+        "characterId": 347,
+        "stockId": 13471,
+        "chapterId": 1326,
+        "characterNameTextKey": "CARD_NAME_OLBELA",
+        "dicingImageAddress": "fg_olbela_s01",
+        "iconAddress": "icon_olbela_s01",
+        "favIncreaseItems": [
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 1,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 2,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 3,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 4,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 5,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 6,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 7,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "nextFavorability": 8,
+            "itemId": 288,
+            "value": 1
+          }
+        ],
+        "favRewards": [
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 1,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1326001,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 2,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_OLVERA_1",
+                "skillEntries": [
+                  {
+                    "skillId": 238,
+                    "replaceSkillId": 0
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 3,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1326002,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 4,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_OLVERA_2",
+                "skillEntries": [
+                  {
+                    "skillId": 239,
+                    "replaceSkillId": 238
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 5,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1326003,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 6,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_OLVERA_3",
+                "skillEntries": [
+                  {
+                    "skillId": 240,
+                    "replaceSkillId": 239
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 7,
+            "executors": [
+              {
+                "class": "ItemGet",
+                "value": 1,
+                "itemId": 278,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_CARD_PACK"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 347,
+            "favorability": 8,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1326004,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "eventId": 188,
+        "characterId": 348,
+        "stockId": 13481,
+        "chapterId": 1327,
+        "characterNameTextKey": "CARD_NAME_DIMMA",
+        "dicingImageAddress": "fg_dimma_s01",
+        "iconAddress": "icon_dimma_s01",
+        "favIncreaseItems": [
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 1,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 2,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 3,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 4,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 5,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 6,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 7,
+            "itemId": 288,
+            "value": 1
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "nextFavorability": 8,
+            "itemId": 288,
+            "value": 1
+          }
+        ],
+        "favRewards": [
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 1,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1327001,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 2,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_DIMA_1",
+                "skillEntries": [
+                  {
+                    "skillId": 241,
+                    "replaceSkillId": 0
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 3,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1327002,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 4,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_DIMA_2",
+                "skillEntries": [
+                  {
+                    "skillId": 242,
+                    "replaceSkillId": 241
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 5,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1327003,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 6,
+            "executors": [
+              {
+                "class": "ReleaseQuestBonus",
+                "questIds": [
+                  1323001,
+                  1330001,
+                  1331001
+                ],
+                "bodyTextKey": "UI_INTERACT_BONUS_SKILL_SNOWLIGHT_DIMA_3",
+                "skillEntries": [
+                  {
+                    "skillId": 243,
+                    "replaceSkillId": 242
+                  }
+                ],
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_QUEST_BONUS"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 7,
+            "executors": [
+              {
+                "class": "ItemGet",
+                "value": 1,
+                "itemId": 278,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_GET_CARD_PACK"
+              }
+            ]
+          },
+          {
+            "eventId": 188,
+            "characterId": 348,
+            "favorability": 8,
+            "executors": [
+              {
+                "class": "StartQuest",
+                "questId": 1327004,
+                "bodyTextKey": "",
+                "subjectTextKey": "UI_INTERACT_UP_REWARD_RELEASE_RESEARCH_QUEST"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

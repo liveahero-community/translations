@@ -8957,6 +8957,78 @@
       "isInHome": false
     }
   ],
+  "11252": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "c",
+      "serifKey": "SERIF_VISCUNAMSNOWLIGHT2612_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "viscunamSnowlight2612",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "",
+      "serifKey": "SERIF_VISCUNAMSNOWLIGHT2612_HERO",
+      "voiceFilename": "",
+      "resourceName": "viscunamSnowlight2612",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "b",
+      "serifKey": "SERIF_VISCUNAMSNOWLIGHT2612_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "viscunamSnowlight2612",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_VISCUNAMSNOWLIGHT2612_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "viscunamSnowlight2612",
+      "isInHome": false
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 28,
+      "faceType": "f",
+      "serifKey": "SERIF_VISCUNAMSNOWLIGHT2612_EVENTB",
+      "voiceFilename": "",
+      "resourceName": "viscunamSnowlight2612",
+      "isInHome": false
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_VISCUNAMSNOWLIGHT2612_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "viscunamSnowlight2612",
+      "isInHome": false
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "c",
+      "serifKey": "SERIF_VISCUNAMSNOWLIGHT2612_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "viscunamSnowlight2612",
+      "isInHome": false
+    }
+  ],
   "11261": [
     {
       "cardType": 1,
@@ -16834,6 +16906,210 @@
       "serifKey": "SERIF_CEPH_EVENTE",
       "voiceFilename": "",
       "resourceName": "ceph",
+      "isInHome": false
+    }
+  ],
+  "13471": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "",
+      "serifKey": "SERIF_OLBELA_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "c",
+      "serifKey": "SERIF_OLBELA_HERO",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "b",
+      "serifKey": "SERIF_OLBELA_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 3,
+      "faceType": "",
+      "serifKey": "SERIF_OLBELA_DAILY",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 6,
+      "faceType": "f",
+      "serifKey": "SERIF_OLBELA_RELATION",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 11,
+      "faceType": "",
+      "serifKey": "SERIF_OLBELA_APPRECIATION",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_OLBELA_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 28,
+      "faceType": "f",
+      "serifKey": "SERIF_OLBELA_EVENTB",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_OLBELA_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "c",
+      "serifKey": "SERIF_OLBELA_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "olbela",
+      "isInHome": false
+    }
+  ],
+  "13481": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "c",
+      "serifKey": "SERIF_DIMMA_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "f",
+      "serifKey": "SERIF_DIMMA_HERO",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "b",
+      "serifKey": "SERIF_DIMMA_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 3,
+      "faceType": "e",
+      "serifKey": "SERIF_DIMMA_DAILY",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 6,
+      "faceType": "c",
+      "serifKey": "SERIF_DIMMA_RELATION",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 11,
+      "faceType": "",
+      "serifKey": "SERIF_DIMMA_APPRECIATION",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_DIMMA_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 28,
+      "faceType": "c",
+      "serifKey": "SERIF_DIMMA_EVENTB",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_DIMMA_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "dimma",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "c",
+      "serifKey": "SERIF_DIMMA_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "dimma",
       "isInHome": false
     }
   ],

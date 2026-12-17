@@ -601,6 +601,28 @@
       "conditions": null,
       "products": [
         {
+          "productId": 220656,
+          "storeId": 3,
+          "storeProductNo": 0,
+          "sortWeight": 900,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 40,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 74,
+            "objectValue": 5
+          },
+          "condition": []
+        },
+        {
           "productId": 110011,
           "storeId": 3,
           "storeProductNo": 110011,
@@ -3632,6 +3654,39 @@
           ]
         },
         {
+          "productId": 111252,
+          "storeId": 3,
+          "storeProductNo": 111252,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 40,
+            "objectValue": 20
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 111252,
+            "objectValue": 1
+          },
+          "condition": [
+            {
+              "class": "ShowInStoreByItemCondition",
+              "itemId": 111252,
+              "stockId": 0,
+              "cardType": 0,
+              "officeLv": 0,
+              "officeProductId": 0,
+              "isAscendingOrder": true,
+              "relationProductIds": []
+            }
+          ]
+        },
+        {
           "productId": 111261,
           "storeId": 3,
           "storeProductNo": 111261,
@@ -5602,6 +5657,72 @@
             {
               "class": "ShowInStoreByItemCondition",
               "itemId": 113351,
+              "stockId": 0,
+              "cardType": 0,
+              "officeLv": 0,
+              "officeProductId": 0,
+              "isAscendingOrder": true,
+              "relationProductIds": []
+            }
+          ]
+        },
+        {
+          "productId": 113471,
+          "storeId": 3,
+          "storeProductNo": 113471,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 40,
+            "objectValue": 20
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 113471,
+            "objectValue": 1
+          },
+          "condition": [
+            {
+              "class": "ShowInStoreByItemCondition",
+              "itemId": 113471,
+              "stockId": 0,
+              "cardType": 0,
+              "officeLv": 0,
+              "officeProductId": 0,
+              "isAscendingOrder": true,
+              "relationProductIds": []
+            }
+          ]
+        },
+        {
+          "productId": 113481,
+          "storeId": 3,
+          "storeProductNo": 113481,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 40,
+            "objectValue": 5
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 113481,
+            "objectValue": 1
+          },
+          "condition": [
+            {
+              "class": "ShowInStoreByItemCondition",
+              "itemId": 113481,
               "stockId": 0,
               "cardType": 0,
               "officeLv": 0,
@@ -8951,6 +9072,72 @@
           ]
         },
         {
+          "productId": 213471,
+          "storeId": 3,
+          "storeProductNo": 213471,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 40,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 213471,
+            "objectValue": 1
+          },
+          "condition": [
+            {
+              "class": "ShowInStoreByItemCondition",
+              "itemId": 213471,
+              "stockId": 0,
+              "cardType": 0,
+              "officeLv": 0,
+              "officeProductId": 0,
+              "isAscendingOrder": true,
+              "relationProductIds": []
+            }
+          ]
+        },
+        {
+          "productId": 213481,
+          "storeId": 3,
+          "storeProductNo": 213481,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 40,
+            "objectValue": 5
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 213481,
+            "objectValue": 1
+          },
+          "condition": [
+            {
+              "class": "ShowInStoreByItemCondition",
+              "itemId": 213481,
+              "stockId": 0,
+              "cardType": 0,
+              "officeLv": 0,
+              "officeProductId": 0,
+              "isAscendingOrder": true,
+              "relationProductIds": []
+            }
+          ]
+        },
+        {
           "productId": 219991,
           "storeId": 3,
           "storeProductNo": 219991,
@@ -8977,28 +9164,6 @@
               "stockId": 0
             }
           ]
-        },
-        {
-          "productId": 220656,
-          "storeId": 3,
-          "storeProductNo": 0,
-          "sortWeight": 900,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 40,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 74,
-            "objectValue": 5
-          },
-          "condition": []
         }
       ],
       "characters": []
@@ -16954,6 +17119,292 @@
           "condition": []
         },
         {
+          "productId": 4103411,
+          "storeId": 99,
+          "storeProductNo": 18,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4103411,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4103412,
+          "storeId": 99,
+          "storeProductNo": 19,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4103412,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4103413,
+          "storeId": 99,
+          "storeProductNo": 20,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4103413,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 20
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104111,
+          "storeId": 99,
+          "storeProductNo": 21,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104111,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104112,
+          "storeId": 99,
+          "storeProductNo": 22,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104112,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104211,
+          "storeId": 99,
+          "storeProductNo": 23,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104211,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104212,
+          "storeId": 99,
+          "storeProductNo": 24,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104212,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104311,
+          "storeId": 99,
+          "storeProductNo": 25,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104311,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104312,
+          "storeId": 99,
+          "storeProductNo": 26,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104312,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104411,
+          "storeId": 99,
+          "storeProductNo": 27,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104411,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104412,
+          "storeId": 99,
+          "storeProductNo": 28,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104412,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104511,
+          "storeId": 99,
+          "storeProductNo": 29,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104511,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
+          "productId": 4104512,
+          "storeId": 99,
+          "storeProductNo": 30,
+          "sortWeight": 1000,
+          "exchangeLimit": 0,
+          "startAt": null,
+          "endAt": null,
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 4104512,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 4000000,
+            "objectValue": 4
+          },
+          "condition": []
+        },
+        {
           "productId": 4101011,
           "storeId": 99,
           "storeProductNo": 31,
@@ -17284,292 +17735,6 @@
           "condition": []
         },
         {
-          "productId": 4103411,
-          "storeId": 99,
-          "storeProductNo": 18,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4103411,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4103412,
-          "storeId": 99,
-          "storeProductNo": 19,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4103412,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4103413,
-          "storeId": 99,
-          "storeProductNo": 20,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4103413,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 20
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104111,
-          "storeId": 99,
-          "storeProductNo": 21,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104111,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104112,
-          "storeId": 99,
-          "storeProductNo": 22,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104112,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104211,
-          "storeId": 99,
-          "storeProductNo": 23,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104211,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104212,
-          "storeId": 99,
-          "storeProductNo": 24,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104212,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104311,
-          "storeId": 99,
-          "storeProductNo": 25,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104311,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104312,
-          "storeId": 99,
-          "storeProductNo": 26,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104312,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104411,
-          "storeId": 99,
-          "storeProductNo": 27,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104411,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104412,
-          "storeId": 99,
-          "storeProductNo": 28,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104412,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104511,
-          "storeId": 99,
-          "storeProductNo": 29,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104511,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
-          "productId": 4104512,
-          "storeId": 99,
-          "storeProductNo": 30,
-          "sortWeight": 1000,
-          "exchangeLimit": 0,
-          "startAt": null,
-          "endAt": null,
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 4104512,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 4000000,
-            "objectValue": 4
-          },
-          "condition": []
-        },
-        {
           "productId": 4111211,
           "storeId": 99,
           "storeProductNo": 46,
@@ -17770,26 +17935,26 @@
       ],
       "characters": []
     },
-    "111": {
-      "storeId": 111,
-      "storeName": "ステラリンク・カーニバル<br>イベントアイテム交換所",
-      "storeBanner": "StellaRevival2611_title",
+    "112": {
+      "storeId": 112,
+      "storeName": "スノーライト・リバイバル<br>イベントアイテム交換所",
+      "storeBanner": "Snowlight2612_title",
       "sortWeight": 0,
       "isHide": false,
       "startAt": null,
-      "endAt": "2026-12-17 14:00:00",
+      "endAt": "2027-01-14 14:00:00",
       "storePrefabAddress": "",
       "confirmWindowAddress": "",
       "conditions": null,
       "products": [
         {
-          "productId": 4116091,
-          "storeId": 111,
+          "productId": 4116124,
+          "storeId": 112,
           "storeProductNo": 0,
           "sortWeight": 1000,
-          "exchangeLimit": 3,
+          "exchangeLimit": 5,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -17799,19 +17964,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 1000
           },
           "condition": []
         },
         {
-          "productId": 4116092,
-          "storeId": 111,
+          "productId": 4116125,
+          "storeId": 112,
           "storeProductNo": 1,
           "sortWeight": 1000,
-          "exchangeLimit": 15,
+          "exchangeLimit": 20,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -17821,19 +17986,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 1500
           },
           "condition": []
         },
         {
-          "productId": 4116093,
-          "storeId": 111,
+          "productId": 4116126,
+          "storeId": 112,
           "storeProductNo": 2,
           "sortWeight": 1000,
           "exchangeLimit": 5,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -17843,19 +18008,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 2500
           },
           "condition": []
         },
         {
-          "productId": 4116094,
-          "storeId": 111,
+          "productId": 4116127,
+          "storeId": 112,
           "storeProductNo": 3,
           "sortWeight": 1000,
           "exchangeLimit": 10,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -17865,19 +18030,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 600
           },
           "condition": []
         },
         {
-          "productId": 4116095,
-          "storeId": 111,
+          "productId": 4116128,
+          "storeId": 112,
           "storeProductNo": 4,
           "sortWeight": 1000,
           "exchangeLimit": 10,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -17887,250 +18052,85 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 120
           },
           "condition": []
         },
         {
-          "productId": 4116096,
-          "storeId": 111,
+          "productId": 4116129,
+          "storeId": 112,
           "storeProductNo": 5,
           "sortWeight": 1000,
           "exchangeLimit": 1,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
             "rewardType": 3,
-            "objectId": 262,
+            "objectId": 313,
             "objectValue": 1
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 400
           },
-          "condition": [
-            {
-              "class": "AggregateHavingItemOnExchangeLimit",
-              "itemId": 262,
-              "stockId": 0,
-              "cardType": 0,
-              "officeLv": 0,
-              "officeProductId": 0,
-              "isAscendingOrder": true,
-              "relationProductIds": []
-            }
-          ]
+          "condition": []
         },
         {
-          "productId": 4116097,
-          "storeId": 111,
+          "productId": 4116130,
+          "storeId": 112,
           "storeProductNo": 6,
           "sortWeight": 1000,
           "exchangeLimit": 1,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
             "rewardType": 3,
-            "objectId": 261,
+            "objectId": 314,
             "objectValue": 1
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 400
           },
-          "condition": [
-            {
-              "class": "AggregateHavingItemOnExchangeLimit",
-              "itemId": 261,
-              "stockId": 0,
-              "cardType": 0,
-              "officeLv": 0,
-              "officeProductId": 0,
-              "isAscendingOrder": true,
-              "relationProductIds": []
-            }
-          ]
+          "condition": []
         },
         {
-          "productId": 4116098,
-          "storeId": 111,
+          "productId": 4116131,
+          "storeId": 112,
           "storeProductNo": 7,
           "sortWeight": 1000,
           "exchangeLimit": 1,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
             "rewardType": 3,
-            "objectId": 258,
+            "objectId": 315,
             "objectValue": 1
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 400
           },
-          "condition": [
-            {
-              "class": "AggregateHavingItemOnExchangeLimit",
-              "itemId": 258,
-              "stockId": 0,
-              "cardType": 0,
-              "officeLv": 0,
-              "officeProductId": 0,
-              "isAscendingOrder": true,
-              "relationProductIds": []
-            }
-          ]
+          "condition": []
         },
         {
-          "productId": 4116099,
-          "storeId": 111,
+          "productId": 4116132,
+          "storeId": 112,
           "storeProductNo": 8,
           "sortWeight": 1000,
-          "exchangeLimit": 1,
+          "exchangeLimit": 2,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 259,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 257,
-            "objectValue": 400
-          },
-          "condition": [
-            {
-              "class": "AggregateHavingItemOnExchangeLimit",
-              "itemId": 259,
-              "stockId": 0,
-              "cardType": 0,
-              "officeLv": 0,
-              "officeProductId": 0,
-              "isAscendingOrder": true,
-              "relationProductIds": []
-            }
-          ]
-        },
-        {
-          "productId": 4116100,
-          "storeId": 111,
-          "storeProductNo": 9,
-          "sortWeight": 1000,
-          "exchangeLimit": 1,
-          "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 260,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 257,
-            "objectValue": 400
-          },
-          "condition": [
-            {
-              "class": "AggregateHavingItemOnExchangeLimit",
-              "itemId": 260,
-              "stockId": 0,
-              "cardType": 0,
-              "officeLv": 0,
-              "officeProductId": 0,
-              "isAscendingOrder": true,
-              "relationProductIds": []
-            }
-          ]
-        },
-        {
-          "productId": 4116101,
-          "storeId": 111,
-          "storeProductNo": 10,
-          "sortWeight": 1000,
-          "exchangeLimit": 1,
-          "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 11007301,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 257,
-            "objectValue": 600
-          },
-          "condition": []
-        },
-        {
-          "productId": 4116102,
-          "storeId": 111,
-          "storeProductNo": 11,
-          "sortWeight": 1000,
-          "exchangeLimit": 1,
-          "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 11209201,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 257,
-            "objectValue": 600
-          },
-          "condition": []
-        },
-        {
-          "productId": 4116103,
-          "storeId": 111,
-          "storeProductNo": 12,
-          "sortWeight": 1000,
-          "exchangeLimit": 1,
-          "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
-          "resetType": 0,
-          "resetDetail": null,
-          "product": {
-            "rewardType": 3,
-            "objectId": 11287101,
-            "objectValue": 1
-          },
-          "currency": {
-            "currencyType": 3,
-            "objectId": 257,
-            "objectValue": 600
-          },
-          "condition": []
-        },
-        {
-          "productId": 4116104,
-          "storeId": 111,
-          "storeProductNo": 13,
-          "sortWeight": 1000,
-          "exchangeLimit": 1,
-          "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18140,19 +18140,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 2500
           },
           "condition": []
         },
         {
-          "productId": 4116105,
-          "storeId": 111,
-          "storeProductNo": 14,
+          "productId": 4116133,
+          "storeId": 112,
+          "storeProductNo": 9,
           "sortWeight": 1000,
           "exchangeLimit": 20,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18162,19 +18162,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 65
           },
           "condition": []
         },
         {
-          "productId": 4116106,
-          "storeId": 111,
-          "storeProductNo": 15,
+          "productId": 4116134,
+          "storeId": 112,
+          "storeProductNo": 10,
           "sortWeight": 1000,
-          "exchangeLimit": 15,
+          "exchangeLimit": 30,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18184,19 +18184,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 1000
           },
           "condition": []
         },
         {
-          "productId": 4116107,
-          "storeId": 111,
-          "storeProductNo": 16,
+          "productId": 4116135,
+          "storeId": 112,
+          "storeProductNo": 11,
           "sortWeight": 1000,
-          "exchangeLimit": 220,
+          "exchangeLimit": 400,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18206,19 +18206,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 80
           },
           "condition": []
         },
         {
-          "productId": 4116108,
-          "storeId": 111,
-          "storeProductNo": 17,
+          "productId": 4116136,
+          "storeId": 112,
+          "storeProductNo": 12,
           "sortWeight": 1000,
-          "exchangeLimit": 150,
+          "exchangeLimit": 300,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18228,19 +18228,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 16
           },
           "condition": []
         },
         {
-          "productId": 4116109,
-          "storeId": 111,
-          "storeProductNo": 18,
+          "productId": 4116137,
+          "storeId": 112,
+          "storeProductNo": 13,
           "sortWeight": 1000,
-          "exchangeLimit": 300,
+          "exchangeLimit": 550,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18250,19 +18250,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 8
           },
           "condition": []
         },
         {
-          "productId": 4116110,
-          "storeId": 111,
-          "storeProductNo": 19,
+          "productId": 4116138,
+          "storeId": 112,
+          "storeProductNo": 14,
           "sortWeight": 1000,
-          "exchangeLimit": 30,
+          "exchangeLimit": 46,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18272,19 +18272,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 25
           },
           "condition": []
         },
         {
-          "productId": 4116111,
-          "storeId": 111,
-          "storeProductNo": 20,
+          "productId": 4116139,
+          "storeId": 112,
+          "storeProductNo": 15,
           "sortWeight": 1000,
-          "exchangeLimit": 15,
+          "exchangeLimit": 22,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18294,19 +18294,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 50
           },
           "condition": []
         },
         {
-          "productId": 4116112,
-          "storeId": 111,
-          "storeProductNo": 21,
+          "productId": 4116140,
+          "storeId": 112,
+          "storeProductNo": 16,
           "sortWeight": 1000,
-          "exchangeLimit": 5,
+          "exchangeLimit": 10,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18316,85 +18316,151 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 100
           },
           "condition": []
         },
         {
-          "productId": 4116113,
-          "storeId": 111,
-          "storeProductNo": 22,
+          "productId": 4116141,
+          "storeId": 112,
+          "storeProductNo": 17,
           "sortWeight": 1000,
-          "exchangeLimit": 60,
+          "exchangeLimit": 46,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
             "rewardType": 3,
-            "objectId": 15,
+            "objectId": 18,
             "objectValue": 1
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 25
           },
           "condition": []
         },
         {
-          "productId": 4116114,
-          "storeId": 111,
-          "storeProductNo": 23,
+          "productId": 4116142,
+          "storeId": 112,
+          "storeProductNo": 18,
           "sortWeight": 1000,
-          "exchangeLimit": 30,
+          "exchangeLimit": 22,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
             "rewardType": 3,
-            "objectId": 16,
+            "objectId": 19,
             "objectValue": 1
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 50
           },
           "condition": []
         },
         {
-          "productId": 4116115,
-          "storeId": 111,
-          "storeProductNo": 24,
+          "productId": 4116143,
+          "storeId": 112,
+          "storeProductNo": 19,
           "sortWeight": 1000,
           "exchangeLimit": 10,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
             "rewardType": 3,
-            "objectId": 17,
+            "objectId": 20,
             "objectValue": 1
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 100
           },
           "condition": []
         },
         {
-          "productId": 4116116,
-          "storeId": 111,
-          "storeProductNo": 25,
+          "productId": 4116144,
+          "storeId": 112,
+          "storeProductNo": 20,
+          "sortWeight": 1000,
+          "exchangeLimit": 46,
+          "startAt": null,
+          "endAt": "2027-01-14 14:00:00",
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 24,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 312,
+            "objectValue": 25
+          },
+          "condition": []
+        },
+        {
+          "productId": 4116145,
+          "storeId": 112,
+          "storeProductNo": 21,
+          "sortWeight": 1000,
+          "exchangeLimit": 22,
+          "startAt": null,
+          "endAt": "2027-01-14 14:00:00",
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 25,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 312,
+            "objectValue": 50
+          },
+          "condition": []
+        },
+        {
+          "productId": 4116146,
+          "storeId": 112,
+          "storeProductNo": 22,
+          "sortWeight": 1000,
+          "exchangeLimit": 10,
+          "startAt": null,
+          "endAt": "2027-01-14 14:00:00",
+          "resetType": 0,
+          "resetDetail": null,
+          "product": {
+            "rewardType": 3,
+            "objectId": 26,
+            "objectValue": 1
+          },
+          "currency": {
+            "currencyType": 3,
+            "objectId": 312,
+            "objectValue": 100
+          },
+          "condition": []
+        },
+        {
+          "productId": 4116147,
+          "storeId": 112,
+          "storeProductNo": 23,
           "sortWeight": 1000,
           "exchangeLimit": 40,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18404,19 +18470,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 100
           },
           "condition": []
         },
         {
-          "productId": 4116117,
-          "storeId": 111,
-          "storeProductNo": 26,
+          "productId": 4116148,
+          "storeId": 112,
+          "storeProductNo": 24,
           "sortWeight": 1000,
           "exchangeLimit": 3,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18426,19 +18492,19 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 120
           },
           "condition": []
         },
         {
-          "productId": 4116118,
-          "storeId": 111,
-          "storeProductNo": 27,
+          "productId": 4116149,
+          "storeId": 112,
+          "storeProductNo": 25,
           "sortWeight": 1000,
           "exchangeLimit": 0,
           "startAt": null,
-          "endAt": "2026-12-17 14:00:00",
+          "endAt": "2027-01-14 14:00:00",
           "resetType": 0,
           "resetDetail": null,
           "product": {
@@ -18448,7 +18514,7 @@
           },
           "currency": {
             "currencyType": 3,
-            "objectId": 257,
+            "objectId": 312,
             "objectValue": 1
           },
           "condition": []
