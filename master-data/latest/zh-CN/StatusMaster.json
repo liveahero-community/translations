@@ -2621,7 +2621,7 @@
     "isGoodStatus": 1,
     "statusType": 1,
     "limitCount": -1,
-    "description": "付与されているバリアの値に応じてATK上昇。（最大2倍。バリアの値が3000の時最大値に到達）<br>バリアが付与されていない場合はATKは上昇しない。"
+    "description": "付与されているバリアの値に応じてATK上升。（最大2倍。バリアの値が3000の时最大値に到达）<br>バリアが付与されていない场合はATKは上升しない。"
   },
   "336": {
     "statusId": 336,
@@ -2629,7 +2629,7 @@
     "isGoodStatus": 0,
     "statusType": 0,
     "limitCount": -1,
-    "description": "全体攻撃のダメージを自分に集める。<br><color=#505050>ターン終了時に残りターンが減少。<br>効果発動時に解除される。</color>"
+    "description": "全体攻撃のダメージを自分に集める。<br><color=#505050>ターン终了时に残りターンが减少。<br>効果発动时に解除される。</color>"
   },
   "1001101": {
     "statusId": 1001101,
@@ -4965,7 +4965,7 @@
     "isGoodStatus": 1,
     "statusType": 2,
     "limitCount": -1,
-    "description": "アクティブスキルによってSPDダウン、超SPDダウンが付与された時、カウントを-5。<br>アクティブスキルによってダメージを受けた時、自身と攻撃を与えたヒーローのSPD差に応じてカウントが減少。(SPD差3につき追加でカウントを-1。SPDの差が30の時最大値に到達。攻撃を与えたヒーローの方がSPDが低い場合はカウントは減少しない)"
+    "description": "アクティブスキルによってSPDダウン、超SPDダウンが付与された时、カウントを-5。<br>アクティブスキルによってダメージを受けた时、自身と攻撃を与えたヒーローのSPD差に応じてカウントが减少。(SPD差3につき追加でカウントを-1。SPDの差が30の时最大値に到达。攻撃を与えたヒーローの方がSPDが低い场合はカウントは减少しない)"
   },
   "1125204": {
     "statusId": 1125204,
@@ -5017,6 +5017,22 @@
   },
   "1125213": {
     "statusId": 1125213,
+    "statusName": "",
+    "isGoodStatus": 1,
+    "statusType": 2,
+    "limitCount": -1,
+    "description": ""
+  },
+  "1125214": {
+    "statusId": 1125214,
+    "statusName": "",
+    "isGoodStatus": 1,
+    "statusType": 2,
+    "limitCount": -1,
+    "description": ""
+  },
+  "1125215": {
+    "statusId": 1125215,
     "statusName": "",
     "isGoodStatus": 1,
     "statusType": 2,
@@ -8109,11 +8125,11 @@
     "isGoodStatus": 1,
     "statusType": 2,
     "limitCount": -1,
-    "description": "最大8。ピンチ状態の味方の行動終了時に+2。"
+    "description": "最大8。ピンチ状态の味方の行动终了时に+2。"
   },
   "1348103": {
     "statusId": 1348103,
-    "statusName": "ディマ再行動済み",
+    "statusName": "ディマ再行动済み",
     "isGoodStatus": 1,
     "statusType": 2,
     "limitCount": -1,
@@ -8121,11 +8137,11 @@
   },
   "1348105": {
     "statusId": 1348105,
-    "statusName": "ディマの行動終了時DEFアップ（小）",
+    "statusName": "ディマの行动终了时DEFアップ（小）",
     "isGoodStatus": 1,
     "statusType": 2,
     "limitCount": 1,
-    "description": "誰かの行動終了時、DEFアップ・無敵が付与されていないピンチ状態の自身にDEFアップ（小）を1回分付与し、味方全体のディマゲージをそれぞれ1消費する。味方の誰かのディマゲージが1以上の時のみ発動。この付与効果は重複しない。"
+    "description": "谁かの行动终了时、DEFアップ・无敌が付与されていないピンチ状态の自身にDEFアップ（小）を1回分付与し、味方全体のディマゲージをそれぞれ1消费する。味方の谁かのディマゲージが1以上の时のみ発动。この付与効果は重复しない。"
   },
   "1348106": {
     "statusId": 1348106,
