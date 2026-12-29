@@ -16160,5 +16160,31 @@
     "endAt": "2027-01-14 14:00:00",
     "roguePortalJson": null,
     "executeLimit": null
+  },
+  "1331": {
+    "chapterId": 1331,
+    "chapterGroupId": 1331,
+    "groupType": 7,
+    "chapterType": 9,
+    "chapterName": "スコアアタッククエスト",
+    "subName": "スノーライト・リバイバル",
+    "peepingName": "難易度：ベリーハード",
+    "sortWeight": 1000,
+    "bannerResourceName": "ui_banner_questchoice_event_Snowlight2612_highdifficult",
+    "bgResourceName": "ui_bg_sprite_quest_highdifficult_Snowlight2612",
+    "selectBannerAddress": "ui_banner_SnowlightScoreAttack_veryhard",
+    "helpPrefabAddress": "Montage2607ScoreAttackHelpWindow",
+    "questSelectPrefabAddress": "",
+    "storyLibraryPrefabAddress": "",
+    "missionGroupId": 1331,
+    "scoreAttackStoreId": 0,
+    "scoreAttackItemIds": null,
+    "conditionChapterId": 0,
+    "conditionChapterButtonLabel": "",
+    "conditionChapterDescription": "",
+    "startAt": "2026-12-29 18:00:00",
+    "endAt": "2027-01-14 14:00:00",
+    "roguePortalJson": null,
+    "executeLimit": null
   }
 }
