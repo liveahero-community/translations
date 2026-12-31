@@ -4671,6 +4671,16 @@
       "voiceFilename": "",
       "resourceName": "hisaki",
       "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "c",
+      "serifKey": "SERIF_HISAKI_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "hisaki",
+      "isInHome": false
     }
   ],
   "10532": [
@@ -5306,6 +5316,16 @@
       "voiceKind": 28,
       "faceType": "f",
       "serifKey": "SERIF_ALPHECCA_EVENTB",
+      "voiceFilename": "",
+      "resourceName": "alphecca",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "c",
+      "serifKey": "SERIF_ALPHECCA_EVENTC",
       "voiceFilename": "",
       "resourceName": "alphecca",
       "isInHome": false
@@ -7099,6 +7119,16 @@
       "voiceFilename": "",
       "resourceName": "sadayoshi",
       "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "c",
+      "serifKey": "SERIF_SADAYOSHI_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "sadayoshi",
+      "isInHome": false
     }
   ],
   "10812": [
@@ -7908,6 +7938,16 @@
       "voiceKind": 28,
       "faceType": "",
       "serifKey": "SERIF_GAIUS_EVENTB",
+      "voiceFilename": "",
+      "resourceName": "gaius",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "c",
+      "serifKey": "SERIF_GAIUS_EVENTC",
       "voiceFilename": "",
       "resourceName": "gaius",
       "isInHome": false
@@ -16172,6 +16212,466 @@
       "serifKey": "SERIF_CONCHE_EVENTD",
       "voiceFilename": "",
       "resourceName": "conche",
+      "isInHome": false
+    }
+  ],
+  "13061": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_HERO",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 3,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_DAILY",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 6,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_RELATION",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 11,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_APPRECIATION",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "maidFire",
+      "isInHome": false
+    }
+  ],
+  "13071": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_HERO",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 3,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_DAILY",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 6,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_RELATION",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 11,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_APPRECIATION",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "maidWater",
+      "isInHome": false
+    }
+  ],
+  "13081": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_HERO",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 3,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_DAILY",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 6,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_RELATION",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 11,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_APPRECIATION",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "maidEarth",
+      "isInHome": false
+    }
+  ],
+  "13091": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_HERO",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 3,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_DAILY",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 6,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_RELATION",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 11,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_APPRECIATION",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "maidLight",
+      "isInHome": false
+    }
+  ],
+  "13101": [
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 4,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_PLAYER",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 5,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_HERO",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": true
+    },
+    {
+      "cardType": 1,
+      "rarity": 0,
+      "voiceKind": 12,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_TOUCH",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 3,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_DAILY",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 6,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_RELATION",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 11,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_APPRECIATION",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": true
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 27,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTA",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 29,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTC",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
+      "isInHome": false
+    },
+    {
+      "cardType": 2,
+      "rarity": 0,
+      "voiceKind": 30,
+      "faceType": "",
+      "serifKey": "SERIF_MAID_EVENTD",
+      "voiceFilename": "",
+      "resourceName": "maidShadow",
       "isInHome": false
     }
   ],

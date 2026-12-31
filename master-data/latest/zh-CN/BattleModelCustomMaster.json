@@ -11928,5 +11928,85 @@
       "effectAddress": "TurnObject_Blooming",
       "targetStockId": 13481
     }
+  },
+  "1365": {
+    "itemId": 21306101,
+    "customJson": {
+      "class": "CustomPlayTurnEffect",
+      "effectAddress": "blooming_Battlein_Effect",
+      "targetStockId": 13061
+    }
+  },
+  "1366": {
+    "itemId": 21306101,
+    "customJson": {
+      "class": "CustomGetTurnEffect",
+      "effectAddress": "TurnObject_Blooming",
+      "targetStockId": 13061
+    }
+  },
+  "1367": {
+    "itemId": 21307101,
+    "customJson": {
+      "class": "CustomPlayTurnEffect",
+      "effectAddress": "blooming_Battlein_Effect",
+      "targetStockId": 13071
+    }
+  },
+  "1368": {
+    "itemId": 21307101,
+    "customJson": {
+      "class": "CustomGetTurnEffect",
+      "effectAddress": "TurnObject_Blooming",
+      "targetStockId": 13071
+    }
+  },
+  "1369": {
+    "itemId": 21308101,
+    "customJson": {
+      "class": "CustomPlayTurnEffect",
+      "effectAddress": "blooming_Battlein_Effect",
+      "targetStockId": 13081
+    }
+  },
+  "1370": {
+    "itemId": 21308101,
+    "customJson": {
+      "class": "CustomGetTurnEffect",
+      "effectAddress": "TurnObject_Blooming",
+      "targetStockId": 13081
+    }
+  },
+  "1371": {
+    "itemId": 21309101,
+    "customJson": {
+      "class": "CustomPlayTurnEffect",
+      "effectAddress": "blooming_Battlein_Effect",
+      "targetStockId": 13091
+    }
+  },
+  "1372": {
+    "itemId": 21309101,
+    "customJson": {
+      "class": "CustomGetTurnEffect",
+      "effectAddress": "TurnObject_Blooming",
+      "targetStockId": 13091
+    }
+  },
+  "1373": {
+    "itemId": 21310101,
+    "customJson": {
+      "class": "CustomPlayTurnEffect",
+      "effectAddress": "blooming_Battlein_Effect",
+      "targetStockId": 13101
+    }
+  },
+  "1374": {
+    "itemId": 21310101,
+    "customJson": {
+      "class": "CustomGetTurnEffect",
+      "effectAddress": "TurnObject_Blooming",
+      "targetStockId": 13101
+    }
   }
 }

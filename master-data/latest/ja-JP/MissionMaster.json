@@ -92160,6 +92160,634 @@
     "sceneCategory": 7,
     "overwriteRewards": []
   },
+  "23192": {
+    "missionId": 23192,
+    "missionCategory": 2,
+    "missionGroupId": 2,
+    "missionTextKey": "MISSION_23192_LABEL",
+    "count": 10,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23193": {
+    "missionId": 23193,
+    "missionCategory": 2,
+    "missionGroupId": 2,
+    "missionTextKey": "MISSION_23193_LABEL",
+    "count": 20,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23194": {
+    "missionId": 23194,
+    "missionCategory": 2,
+    "missionGroupId": 2,
+    "missionTextKey": "MISSION_23194_LABEL",
+    "count": 30,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23195": {
+    "missionId": 23195,
+    "missionCategory": 2,
+    "missionGroupId": 2,
+    "missionTextKey": "MISSION_23195_LABEL",
+    "count": 50,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23196": {
+    "missionId": 23196,
+    "missionCategory": 2,
+    "missionGroupId": 2,
+    "missionTextKey": "MISSION_23196_LABEL",
+    "count": 70,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23197": {
+    "missionId": 23197,
+    "missionCategory": 2,
+    "missionGroupId": 2,
+    "missionTextKey": "MISSION_23197_LABEL",
+    "count": 10,
+    "sortWeight": 800,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 34,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23198": {
+    "missionId": 23198,
+    "missionCategory": 2,
+    "missionGroupId": 1318,
+    "missionTextKey": "MISSION_23198_LABEL",
+    "count": 1,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 5,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 5,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 27,
+        "objectValue": 2,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 2,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 34,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 35,
+        "objectValue": 25000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 25000,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 317,
+        "objectValue": 4,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 4,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23199": {
+    "missionId": 23199,
+    "missionCategory": 2,
+    "missionGroupId": 1318,
+    "missionTextKey": "MISSION_23199_LABEL",
+    "count": 2,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 11,
+        "objectValue": 20000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 20000,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 28,
+        "objectValue": 2,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 2,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 34,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23200": {
+    "missionId": 23200,
+    "missionCategory": 2,
+    "missionGroupId": 1318,
+    "missionTextKey": "MISSION_23200_LABEL",
+    "count": 3,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 29,
+        "objectValue": 5,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 5,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 30,
+        "objectValue": 5000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 5000,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 34,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23201": {
+    "missionId": 23201,
+    "missionCategory": 2,
+    "missionGroupId": 1318,
+    "missionTextKey": "MISSION_23201_LABEL",
+    "count": 4,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 27,
+        "objectValue": 3,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 3,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 28,
+        "objectValue": 3,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 3,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 34,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 35,
+        "objectValue": 35000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 35000,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23202": {
+    "missionId": 23202,
+    "missionCategory": 2,
+    "missionGroupId": 1318,
+    "missionTextKey": "MISSION_23202_LABEL",
+    "count": 5,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 11,
+        "objectValue": 20000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 20000,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 34,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 59,
+        "objectValue": 20,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 20,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23203": {
+    "missionId": 23203,
+    "missionCategory": 2,
+    "missionGroupId": 1318,
+    "missionTextKey": "MISSION_23203_LABEL",
+    "count": 6,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 1,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 1,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 30,
+        "objectValue": 5000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 5000,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 59,
+        "objectValue": 30,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 30,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 135,
+        "objectValue": 10,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 10,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
+  "23204": {
+    "missionId": 23204,
+    "missionCategory": 2,
+    "missionGroupId": 1318,
+    "missionTextKey": "MISSION_23204_LABEL",
+    "count": 7,
+    "sortWeight": 1000,
+    "startAt": null,
+    "endAt": "2027-01-21 14:00:00",
+    "receiveConditions": [],
+    "displayConditions": [],
+    "bannerAddress": "",
+    "rewards": [
+      {
+        "rewardType": 3,
+        "objectId": 2,
+        "objectValue": 5,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 5,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 11,
+        "objectValue": 10000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 10000,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 35,
+        "objectValue": 40000,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 40000,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 135,
+        "objectValue": 15,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 15,
+        "baseRewardBonusRate": 0
+      },
+      {
+        "rewardType": 3,
+        "objectId": 166,
+        "objectValue": 5,
+        "bonus": 100,
+        "fixAddValue": 0,
+        "isAddDrop": false,
+        "isAddReward": false,
+        "finalValue": 5,
+        "baseRewardBonusRate": 0
+      }
+    ],
+    "sceneCategory": 7,
+    "overwriteRewards": []
+  },
   "30001": {
     "missionId": 30001,
     "missionCategory": 3,
